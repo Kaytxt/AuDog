@@ -1,0 +1,82 @@
+/* Este arquivo contém os estilos personalizados para o site AuDog */
+
+/* Definição de variáveis de cores para facilitar a manutenção */
+:root {
+    --audog-orange: #FF8C00; /* Laranja principal da marca */
+    --audog-blue-dark: #1F2C5C; /* Azul escuro principal da marca */
+    --audog-white: #FFFFFF; /* Branco */
+    --audog-light-gray: #f8f9fa; /* Um cinza claro para fundos alternados */
+}
+
+/* Estilo para a seção de destaque (a primeira parte da página) */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("img/cachorro-fundo.jpg") no-repeat center center;
+    background-size: cover;
+    height: 70vh;
+}
+
+/* Estilo para as imagens dentro dos cards de serviço */
+.card-img-top-custom {
+    max-height: 200px; 
+    width: 100%; 
+    display: block;
+    margin: 0 auto;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Propriedades gerais de espaçamento entre as seções */
+section {
+    padding: 60px 0;
+}
+
+/* Estilo para a logo no cabeçalho */
+.logo-audog {
+    height: 50px; 
+    width: auto;
+    object-fit: contain;
+}
+
+/* Classes customizadas para cores, que usam as variáveis definidas no início */
+.bg-dark-custom {
+    background-color: var(--audog-blue-dark) !important;
+}
+
+.text-orange-custom {
+    color: var(--audog-orange) !important;
+}
+
+.text-blue-dark-custom {
+    color: var(--audog-blue-dark) !important;
+}
+
+.btn-primary-custom {
+    background-color: var(--audog-orange) !important;
+    border-color: var(--audog-orange) !important;
+    color: var(--audog-white) !important;
+}
+
+.btn-primary-custom:hover {
+    background-color: #e67e00 !important; /* Cor mais escura no hover */
+    border-color: #e67e00 !important;
+}
+
+.bg-light-custom {
+    background-color: var(--audog-light-gray) !important;
+}
+
+.border-orange-custom {
+    border-color: var(--audog-orange) !important;
+}
+
+/* Efeito de destaque ao passar o mouse sobre os cards */
+.card:hover {
+    transform: translateY(-5px); /* Move o card um pouco para cima */
+    transition: transform 0.3s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Adiciona uma sombra */
+}
+
+/* Estilo para o rodapé */
+footer {
+    background-color: var(--audog-blue-dark) !important;
+}

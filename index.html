@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuDog - Hotel e Creche para Cachorros</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark-custom">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="img/logo.png" alt="Logo AuDog" class="logo-audog">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">Sobre Nós</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicos">Serviços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-white text-center d-flex align-items-center justify-content-center">
+        <div class="container">
+            <h1 class="display-4">A segunda casa do seu melhor amigo!</h1>
+            <p class="lead">Hospedagem segura e divertida para cães de todos os tamanhos.</p>
+            <a href="#contato" class="btn btn-primary-custom btn-lg mt-3">Faça sua Reserva</a>
+        </div>
+    </header>
+
+    <section id="sobre" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="mb-4 text-orange-custom">O Paraíso dos Cachorros</h2>
+                    <p>No <strong>AuDog</strong>, acreditamos que seu cachorro merece o melhor tratamento, como um verdadeiro membro da família. É por isso que criamos um ambiente que vai além de uma simples hospedagem: é um refúgio seguro e acolhedor onde a diversão e o carinho nunca acabam.</p>
+                    <p>Nossas instalações foram projetadas para garantir o conforto e a felicidade do seu pet. Oferecemos suítes individuais e espaçosas, áreas de recreação amplas para brincadeiras e socialização, além de uma equipe dedicada que supervisiona cada detalhe, 24 horas por dia.</p>
+                    <p>Mais do que cuidadores, somos apaixonados por animais. Nossa equipe é formada por profissionais qualificados e, acima de tudo, por amantes de cães. Eles garantem que cada hóspede receba atenção personalizada, com atividades adaptadas à sua energia e necessidades. No <strong>AuDog</strong>, seu melhor amigo vai se sentir em casa, recebendo todo o amor e a diversão que ele merece.</p>
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0 text-center">
+                    <img src="img/cachorro.jpg" class="img-fluid rounded" alt="Cachorros brincando">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="bg-light-custom py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 text-orange-custom">Nossos Serviços</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 text-center border-orange-custom">
+                        <div class="card-body">
+                            <img src="img/cachorro-hospedagem.jpg" class="card-img-top-custom mb-3" alt="Cachorro dormindo confortavelmente">
+                            <h5 class="card-title text-blue-dark-custom">Hospedagem Noturna</h5>
+                            <p class="card-text">Suítes individuais e confortáveis, com supervisão 24h e passeios diários.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 text-center border-orange-custom">
+                        <div class="card-body">
+                            <img src="img/cachorro-diurno.jpg" class="card-img-top-custom mb-3" alt="Cachorros brincando na creche">
+                            <h5 class="card-title text-blue-dark-custom">Creche Diurna</h5>
+                            <p class="card-text">Atividades e socialização durante o dia. Perfeito para gastar energia!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 text-center border-orange-custom">
+                        <div class="card-body">
+                            <img src="img/cachorro-banho.jpg" class="card-img-top-custom mb-3" alt="Cachorro sendo tosado/tomando banho">
+                            <h5 class="card-title text-blue-dark-custom">Banho e Tosa</h5>
+                            <p class="card-text">Deixe seu cãozinho ainda mais bonito e cheiroso com nossos serviços de higiene.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="mb-4 text-orange-custom">Marque uma Visita</h2>
+                    <p class="lead">Quer conhecer o nosso espaço? Entre em contato e agende um horário para nós e seu pet.</p>
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control border-orange-custom" placeholder="Seu Nome Completo">
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control border-orange-custom" placeholder="Seu E-mail">
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control border-orange-custom" rows="4" placeholder="Sua Mensagem"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary-custom btn-lg">Enviar Mensagem</button>
+                    </form>
+                    <div class="mt-4 text-blue-dark-custom">
+                        <p>Telefone: (XX) XXXX-XXXX</p>
+                        <p>E-mail: contato@audog.com.br</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark-custom text-white text-center py-4">
+        <div class="container">
+            <p>&copy; 2025 AuDog - Hotel e Creche. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
